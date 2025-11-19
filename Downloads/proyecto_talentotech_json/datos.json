@@ -1,0 +1,17 @@
+{
+    "manizales": {
+        "temperatura": 21,
+        "humedad": 65,
+        "radiacion": 480
+    },
+    "bogota": {
+        "temperatura": 16,
+        "humedad": 70,
+        "radiacion": 420
+    },
+    "cali": {
+        "temperatura": 28,
+        "humedad": 55,
+        "radiacion": 600
+    }
+}
